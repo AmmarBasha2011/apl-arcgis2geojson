@@ -1,20 +1,20 @@
 {
-  "name": "arcgis2geojson",
-  "package": "arcgis2geojson",
-  "version": "1.0.0",
-  "title": "مكتبة arcgis2geojson — مكتبة arcgis2geojson للغة APL للغة APL",
-  "description": "مكتبة arcgis2geojson للغة APL. كلمات عربية للغة APL تلف حزمة arcgis2geojson.",
-  "entry": "arcgis2geojson_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "arcgis2geojson"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "arcgis2geojson"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-arcgis2geojson"
+ "name": "arcgis2geojson",
+ "package": "arcgis2geojson",
+ "version": "1.0.0",
+ "title": "مكتبة arcgis2geojson للغة APL",
+ "description": "مكتبة arcgis2geojson للغة APL. كلمات عربية للغة APL تلف حزمة arcgis2geojson.",
+ "entry": "arcgis2geojson_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "arcgis2geojson"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "arcgis2geojson"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-arcgis2geojson"
 }
