@@ -3,7 +3,7 @@
  "package": "arcgis2geojson",
  "version": "1.0.0",
  "title": "مكتبة arcgis2geojson للغة APL",
- "description": "مكتبة arcgis2geojson للغة APL. كلمات عربية للغة APL تلف حزمة arcgis2geojson.",
+ "description": "تحويل ArcGIS JSON إلى GeoJSON بأسماء عربية: إغلاق الحلقات وتقاطع المصفوفات.",
  "entry": "arcgis2geojson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
